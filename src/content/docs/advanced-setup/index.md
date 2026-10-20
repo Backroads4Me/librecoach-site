@@ -40,4 +40,4 @@ Switch and sensor inputs your coach's control module reports arrive numbered rat
 
 ## Community Recommendations
 
-Have an app or integration that works great with LibreCoach? Share it on <a href="https://discord.gg/VZCAESHn2h" target="_blank" rel="noopener noreferrer">Discord</a> or the <a href="https://www.facebook.com/groups/librecoach/" target="_blank" rel="noopener noreferrer">Facebook Group</a>!
+Have an app or integration that works great with LibreCoach? Share it on <a href="https://discord.gg/VZCAESHn2h" target="_blank" rel="noopener noreferrer">Discord</a>, the <a href="https://www.facebook.com/groups/librecoach/" target="_blank" rel="noopener noreferrer">Facebook Group</a>, or <a href="https://github.com/Backroads4Me/ha-addons/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a>!

@@ -7,10 +7,11 @@ sidebar:
 draft: false
 ---
 
-The LibreCoach community hangs out in two places:
+The LibreCoach community hangs out in three places:
 
 - <a href="https://www.facebook.com/groups/librecoach/" target="_blank" rel="noopener noreferrer">**Facebook Group**</a>: General discussion, show-and-tell, and support.
 - <a href="https://discord.gg/VZCAESHn2h" target="_blank" rel="noopener noreferrer">**Discord Server**</a>: Real-time chat and quick questions.
+- <a href="https://github.com/Backroads4Me/ha-addons/discussions" target="_blank" rel="noopener noreferrer">**GitHub Discussions**</a>: Searchable questions and answers. No Facebook account needed.
 
 ## Asking for Help
 

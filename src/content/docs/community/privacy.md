@@ -21,11 +21,11 @@ Your motorhome's data belongs to you, not a cloud provider.
 
 Data collection is intentionally limited to the absolute minimum:
 
-### 1. Interest Checks & Waitlists
+### 1. Kit Orders
 
-If you sign up for updates regarding the **Pre-Assembled Kit**, your **email address** is collected.
+If you order a **Pre-Assembled Kit**, your **name**, **email address**, and **shipping address** are collected.
 
-- **Usage:** Strictly to notify you if/when the hardware becomes available.
+- **Usage:** Strictly to process, ship, and support your order.
 - **No Sharing:** Email addresses are never sold, traded, or shared with third parties.
 
 ### 2. Website Analytics

@@ -26,6 +26,8 @@ If you can follow step-by-step instructions and are comfortable with basic techn
 
 It helps to be comfortable handling small parts and following along carefully. The steps are approachable, but they do require careful attention. If you'd rather not make the final connection to your RV's wiring yourself, any RV technician can help with that one step.
 
+Rather not build it? A [pre-assembled kit](/kit/) is available.
+
 ## Build Path
 
 Complete these steps in order. Each links to its full guide:

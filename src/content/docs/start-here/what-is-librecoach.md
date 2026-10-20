@@ -27,7 +27,7 @@ It discovers lights, switches, tanks, and controllers on its own as they show up
 
 You can then control the coach from a phone, tablet, wall-mounted screen, or any web browser. The factory switches and panels keep working exactly as before. LibreCoach adds to them; it doesn't replace them.
 
-The parts are standard and easy to replace. A complete DIY system typically costs **under $350**.
+The parts are standard and easy to replace. A complete DIY system typically costs **around $350**.
 
 ## Why Home Assistant
 
@@ -67,13 +67,14 @@ You walk through the coach, flip a switch, see which entity changes, and rename 
 
 ## Getting Started
 
-You can build the hardware yourself from standard parts. Plan on about $350 and a few hours of assembly and setup. If you'd rather not build it, you can join the interest list for a possible pre-assembled kit.
+You can build the hardware yourself from standard parts. Plan on around $350 and a few hours of assembly and setup. If you can't or would rather not build it, a pre-assembled kit is available for $500 shipped.
 
 [View the Hardware & Assembly Guide](/build/hardware/)
 
-[Pre-Assembled Kit Interest List](/start-here/kit-interest/)
+[Order a Pre-Assembled Kit](/kit/)
 
 ## Need Help?
 
 - Join the <a href="https://discord.gg/VZCAESHn2h" target="_blank" rel="noopener noreferrer">Discord</a> or <a href="https://www.facebook.com/groups/librecoach/" target="_blank" rel="noopener noreferrer">Facebook Group</a>
+- Ask questions in <a href="https://github.com/Backroads4Me/ha-addons/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a>
 - Report issues or contribute on <a href="https://github.com/backroads4me/ha-addons/tree/main/librecoach" target="_blank" rel="noopener noreferrer">GitHub</a>
