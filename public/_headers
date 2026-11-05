@@ -1,3 +1,23 @@
+# Cloudflare Workers static-asset response headers.
+# When several path rules match a request, their headers are all applied.
+#
+# Content-Security-Policy:
+# - script-src/style-src 'unsafe-inline': Starlight ships inline scripts and
+#   styles (theme init, sidebar state, table of contents).
+# - script-src 'wasm-unsafe-eval': Pagefind search instantiates WebAssembly.
+# - img-src: cdn.buymeacoffee.com serves the about-page badge and
+#   my.home-assistant.io serves the "Open in Home Assistant" badges. These are
+#   the only external subresources in the built site.
+# Strict-Transport-Security leaves out includeSubDomains so it covers only
+# librecoach.com itself.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.buymeacoffee.com https://my.home-assistant.io; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
 /og-default.png
   Cache-Control: public, max-age=86400
 
