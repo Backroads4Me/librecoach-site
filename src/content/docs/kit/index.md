@@ -31,7 +31,7 @@ The [kit setup guide](/kit/setup/) walks through each step.
 
 ### Price
 
-**$500, shipping included.**
+**$400, shipping included.**
 
 If you're comfortable building it yourself, please do. The [build guide](/build/overview/) is free, and you can ask questions in the <a href="https://www.facebook.com/groups/librecoach/" target="_blank" rel="noopener noreferrer">Facebook group</a> or on <a href="https://discord.gg/VZCAESHn2h" target="_blank" rel="noopener noreferrer">Discord</a> along the way.
 

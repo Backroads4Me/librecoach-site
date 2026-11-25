@@ -67,7 +67,7 @@ You walk through the coach, flip a switch, see which entity changes, and rename 
 
 ## Getting Started
 
-You can build the hardware yourself from standard parts. Plan on around $350 and a few hours of assembly and setup. If you can't or would rather not build it, a pre-assembled kit is available for $500 shipped.
+You can build the hardware yourself from standard parts. Plan on around $350 and a few hours of assembly and setup. If you can't or would rather not build it, a pre-assembled kit is available for $400 shipped.
 
 [View the Hardware & Assembly Guide](/build/hardware/)
 
