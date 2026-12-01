@@ -41,7 +41,7 @@ _Prices change often, but this build currently costs around $350._
 
 ### Recommended Vendors in No Particular Order
 
-- <a href="https://www.waveshare.com" target="_blank" rel="noopener">Waveshare</a>
+- <a href="https://www.waveshare.com/?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
 - <a href="https://www.pishop.us" target="_blank" rel="noopener">PiShop</a>
 - <a href="https://thepihut.com/" target="_blank" rel="noopener">The Pi Hut</a>
 - <a href="https://www.canakit.com" target="_blank" rel="noopener">CanaKit</a>
