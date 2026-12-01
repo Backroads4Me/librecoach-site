@@ -14,7 +14,7 @@ Once you've [identified your devices](/configuration/identify-devices/), it's ti
 ![LibreCoach dashboard](../../../assets/dashboards/librecoach_dashboard_dark.webp)
 
 :::note[Want to see what's possible?]
-The dashboard above uses custom cards from [HACS](/advanced-setup/hacs/) that go well beyond the built-in cards. Download the complete example below for inspiration or as a starting point. Don't worry if your first dashboard doesn't look like this. Start simple and refine it as you learn what works for your RV.
+The dashboard above uses custom cards from the [Marketplace](/advanced-setup/hacs/) that go well beyond the built-in cards. Download the complete example below for inspiration or as a starting point. Don't worry if your first dashboard doesn't look like this. Start simple and refine it as you learn what works for your RV.
 :::
 
 There are three ways to build a dashboard. Most people start with one and mix in the others over time:
@@ -59,7 +59,7 @@ The **visual editor** is a drag-and-drop interface built into Home Assistant. No
 
 ### 3. Add cards
 
-In each view, click **+ Add Card** and pick cards to display and control your devices. Start with the built-in cards; they're basic but functional. When you want more polish, add custom cards from [HACS](/advanced-setup/hacs/).
+In each view, click **+ Add Card** and pick cards to display and control your devices. Start with the built-in cards; they're basic but functional. When you want more polish, add custom cards from the [Marketplace](/advanced-setup/hacs/).
 
 ## Dashboard Prompt Export
 
@@ -67,7 +67,7 @@ LibreCoach can generate a structured dashboard prompt from your actual devices. 
 
 Two variants are available:
 
-- **Mushroom Cards**: polished card styles; requires [HACS cards](/advanced-setup/hacs/).
+- **Mushroom Cards**: polished card styles; requires [Marketplace cards](/advanced-setup/hacs/).
 - **Standard Cards**: native Home Assistant cards only; no extra installs needed.
 
 To export a dashboard prompt:
@@ -87,12 +87,12 @@ The example is a complete dashboard with lighting, climate, shades, locks, tanks
 
 **<a href="/downloads/librecoach-dashboard.yml" download="librecoach-dashboard.yml">Download the LibreCoach dashboard YAML</a>** · [View the YAML](/downloads/librecoach-dashboard.yml)
 
-The example requires these HACS frontend cards:
+The example requires these Marketplace dashboard cards:
 
 - [Mushroom](https://github.com/piitaya/lovelace-mushroom) for the light, shade, and entity cards.
 - [Power Flow Card Plus](https://github.com/flixlix/power-flow-card-plus) for the AC and DC energy diagrams.
 
-Install both cards through [HACS](/advanced-setup/hacs/) and reload your browser before importing the YAML.
+Install both cards through the [Marketplace](/advanced-setup/hacs/) and reload your browser before importing the YAML.
 
 :::caution[Use the dashboard URL `librecoach`]
 The example's navigation links use `/dashboard-librecoach/...`. Set the new Home Assistant dashboard's URL to **`librecoach`** so its navigation buttons work.

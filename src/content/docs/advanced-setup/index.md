@@ -26,9 +26,9 @@ Your LibreCoach setup reflects hours of work: dashboards, automations, and custo
 
 Apps extend LibreCoach with new features, integrations, and utilities.
 
-## [HACS](/advanced-setup/hacs/)
+## [Marketplace](/advanced-setup/hacs/)
 
-The Home Assistant Community Store provides thousands of community-created integrations, themes, and frontend cards that expand LibreCoach beyond the core features.
+Home Assistant's built-in Marketplace, formerly HACS, provides thousands of community-created integrations, themes, and dashboard cards that expand LibreCoach beyond the core features.
 
 ## [Reverse-Engineering Unknown Devices](/advanced-setup/reverse-engineering/)
 
