@@ -23,9 +23,9 @@ _Disclosure: This site uses affiliate links. If you make a purchase through thes
 #### The build guide assumes the following components.
 
 1.  Raspberry Pi 5 (4GB): <a href="https://amzn.to/4ak7eZU" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
-2.  Waveshare Isolated RS485 CAN HAT (B): <a href="https://amzn.to/4r1H444" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/rs485-can-hat-b.htm" target="_blank" rel="noopener">Waveshare</a>
-3.  Waveshare PCIe to M.2 Adapter (E): <a href="https://amzn.to/3SOfWtc" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/pcie-to-m.2-board-e.htm" target="_blank" rel="noopener">Waveshare</a>
-4.  NVMe SSD: <a href="https://amzn.to/4xRRM0Y" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/sk-nvme-2242-128g-ssd-m.2.htm?sku=27379" target="_blank" rel="noopener">Waveshare</a> (M key 2230 or 2242 format)
+2.  Waveshare Isolated RS485 CAN HAT (B): <a href="https://amzn.to/4r1H444" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/rs485-can-hat-b.htm?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
+3.  Waveshare PCIe to M.2 Adapter (E): <a href="https://amzn.to/3SOfWtc" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/pcie-to-m.2-board-e.htm?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
+4.  NVMe SSD: <a href="https://amzn.to/4xRRM0Y" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/sk-nvme-2242-128g-ssd-m.2.htm?sku=27379&aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a> (M key 2230 or 2242 format)
 5.  Case: <a href="https://amzn.to/3LVEvl5" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://amzn.to/4xMXEJ7" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
 6.  Power Supply: <a href="https://amzn.to/3LH7toM" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> (USB-C 27W+)
 7.  USB NVMe Enclosure: <a href="https://amzn.to/46lNDGo" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
