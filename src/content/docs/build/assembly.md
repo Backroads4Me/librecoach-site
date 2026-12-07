@@ -1,7 +1,7 @@
 ---
 filename: assembly
 title: Assembly
-description: Detailed instructions with photos for assembling LibreCoach.
+description: Step-by-step illustrated guide to assembling the Raspberry Pi 5, NVMe adapter, Waveshare CAN HAT, and case for LibreCoach.
 sidebar:
   order: 4
 draft: false

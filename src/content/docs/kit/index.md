@@ -15,13 +15,13 @@ LibreCoach is free and open source, and the [build guide](/build/overview/) will
 LibreCoach only works with RVs that use an RV-C network. Many motorhomes do, but most travel trailers and fifth wheels don't. See [Which RVs are compatible?](/community/faq/#which-rvs-are-compatible) before ordering.
 :::
 
-### What's Included
+## What's Included
 
 - **Hardware:** A Raspberry Pi 5-based unit with an NVMe drive and a CAN interface. Exact components may vary from the DIY build as I find better or more available parts.
 - **Software:** Home Assistant and LibreCoach installed and set up before it ships.
 - **Cables:** The RV-C cable needed to connect to your coach.
 
-### What You'll Still Do
+## What You'll Still Do
 
 - **First setup:** Power it with a USB-C power supply, connect it to your router with an ethernet cable, log in, and set up Wi-Fi if you like. The power supply and ethernet cable aren't included, but both are available as add-ons.
 - **Connect to your coach:** Plug the RV-C cable into an open port in your coach. Once it's in the coach, the cable powers the device.
@@ -29,13 +29,13 @@ LibreCoach only works with RVs that use an RV-C network. Many motorhomes do, but
 
 The [kit setup guide](/kit/setup/) walks through each step.
 
-### Price
+## Price
 
 **$400, shipping included.**
 
 If you're comfortable building it yourself, please do. The [build guide](/build/overview/) is free, and you can ask questions in the <a href="https://www.facebook.com/groups/librecoach/" target="_blank" rel="noopener noreferrer">Facebook group</a> or on <a href="https://discord.gg/VZCAESHn2h" target="_blank" rel="noopener noreferrer">Discord</a> along the way.
 
-### How to Order
+## How to Order
 
 Send me an email to place an order. Include your RV's year, make, and model so I can confirm it's compatible, and let me know if you'd like to add a USB-C power supply or ethernet cable. I'll reply to confirm availability, collect your shipping address, and send payment details.
 

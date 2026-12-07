@@ -1,7 +1,7 @@
 ---
 filename: acknowledgements
 title: Acknowledgements
-description: The open-source projects and people LibreCoach builds on.
+description: Open-source projects and community protocol research that power LibreCoach, including Home Assistant, Mosquitto, and Node-RED.
 sidebar:
   order: 10
 draft: false

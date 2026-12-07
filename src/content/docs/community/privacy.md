@@ -1,7 +1,7 @@
 ---
 filename: privacy
 title: Privacy Policy
-description: How LibreCoach handles (and doesn't handle) your data.
+description: LibreCoach privacy policy explaining local-first RV data ownership, zero telemetry, and minimal kit-order contact details.
 sidebar:
   hidden: true
 draft: false

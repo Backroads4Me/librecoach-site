@@ -1,7 +1,7 @@
 ---
 filename: hardware
 title: Hardware Options
-description: Bill of Materials and vendors for LibreCoach.
+description: Recommended Raspberry Pi 5, Waveshare CAN HAT, NVMe storage, and NMEA 2000 cabling bill of materials for building LibreCoach.
 sidebar:
   order: 2
   label: Hardware

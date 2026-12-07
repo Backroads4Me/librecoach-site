@@ -1,6 +1,7 @@
 ---
 filename: connect
 title: Community
+description: Join the LibreCoach community on Facebook, Discord, or GitHub Discussions for build help, troubleshooting, and bug reports.
 sidebar:
   order: 3
   label: Community

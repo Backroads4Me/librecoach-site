@@ -1,7 +1,7 @@
 ---
 filename: faq
 title: FAQ
-description: Common questions about LibreCoach.
+description: Answers on RV-C compatibility, offline operation, existing Home Assistant setups, safety, and fallback controls in LibreCoach.
 sidebar:
   order: 4
 draft: false

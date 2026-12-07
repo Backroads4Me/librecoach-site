@@ -1,7 +1,7 @@
 ---
 filename: about
 title: About LibreCoach
-description: Why I built LibreCoach, and how you can help keep it going.
+description: Why mechanical engineer Ted (Backroads4Me) built LibreCoach full-time on the road to replace aging RV control panels with Home Assistant.
 sidebar:
   order: 1
 draft: false

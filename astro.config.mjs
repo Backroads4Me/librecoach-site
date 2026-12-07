@@ -1,10 +1,55 @@
 // @ts-check
+import { execFileSync } from "node:child_process";
 import { defineConfig } from "astro/config";
 import Icons from "starlight-plugin-icons";
 import UnoCSS from "unocss/astro";
 import starlightThemeSix from "@six-tech/starlight-theme-six";
 
 import sitemap from "@astrojs/sitemap";
+
+/**
+ * Build a map from doc URL pathname to its latest git commit ISO timestamp so
+ * `@astrojs/sitemap` emits accurate `<lastmod>` entries.
+ * @returns {Map<string, string>}
+ */
+function getDocLastModMap() {
+  /** @type {Map<string, string>} */
+  const map = new Map();
+  try {
+    const raw = execFileSync(
+      "git",
+      ["log", "--format=t:%cI", "--name-only", "-z", "--", "src/content/docs"],
+      { encoding: "utf-8", maxBuffer: 10 * 1024 * 1024 },
+    );
+    let currentDate = "";
+    for (const chunk of raw.split("\0")) {
+      const entry = chunk.replace(/^\n/, "");
+      if (!entry) continue;
+      if (entry.startsWith("t:")) {
+        currentDate = entry.slice(2);
+        continue;
+      }
+      if (!currentDate) continue;
+      const rel = entry
+        .replace(/^src\/content\/docs\//, "")
+        .replace(/\.(md|mdx)$/, "");
+      const pathname =
+        rel === "index"
+          ? "/"
+          : rel.endsWith("/index")
+            ? `/${rel.slice(0, -"/index".length)}/`
+            : `/${rel}/`;
+      if (!map.has(pathname)) {
+        map.set(pathname, currentDate);
+      }
+    }
+  } catch {
+    // Skip lastmod enrichment if git history is unavailable.
+  }
+  return map;
+}
+
+const docLastModMap = getDocLastModMap();
 
 // @six-tech/starlight-theme-six (latest as of 1.0.16) ships an invalid
 // selector in styles/base.css: `:after :before` where it intends the
@@ -39,12 +84,22 @@ function fixThemeSixBaseCss() {
 export default defineConfig({
   site: "https://LibreCoach.com",
   output: "static",
+  image: {
+    layout: "constrained",
+    responsiveStyles: true,
+  },
   vite: {
     plugins: [fixThemeSixBaseCss()],
   },
 
   integrations: [
-    sitemap(),
+    sitemap({
+      serialize(item) {
+        const pathname = new URL(item.url).pathname;
+        const lastmod = docLastModMap.get(pathname);
+        return lastmod ? { ...item, lastmod } : item;
+      },
+    }),
     UnoCSS(),
     Icons({
       starlight: {
@@ -81,10 +136,11 @@ export default defineConfig({
           starlightThemeSix({
             //optional
             footerText:
-              'LibreCoach - Take Your RV Further • <a href="/community/about/">About</a> • <a href="/community/privacy/" target="_blank" rel="noopener">Privacy Policy</a>',
+              'LibreCoach - Take Your RV Further • <a href="/community/about/">About</a> • <a href="/community/disclaimer/">Disclaimer</a> • <a href="/community/privacy/" target="_blank" rel="noopener">Privacy Policy</a>',
           }),
         ],
         customCss: ["./src/styles/custom.css"],
+        routeMiddleware: "./src/routeData.ts",
         components: {
           Sidebar: "./src/components/starlight/Sidebar.astro",
         },
@@ -93,7 +149,7 @@ export default defineConfig({
           src: "./public/logo.svg",
           replacesTitle: false,
         },
-        lastUpdated: false,
+        lastUpdated: true,
         disable404Route: true,
         editLink: {
           baseUrl: "https://github.com/backroads4me/librecoach-site/edit/main/",

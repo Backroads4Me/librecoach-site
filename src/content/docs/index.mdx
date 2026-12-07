@@ -1,17 +1,20 @@
 ---
 filename: index
 title: Home
-description: Connect your RV to Home Assistant for flexible, modern control and monitoring.
+description: LibreCoach bridges RV-C CAN bus networks into Home Assistant on a Raspberry Pi for local-first RV lighting, climate, tank, and power control.
 template: splash
 draft: false
 ---
 
+import { Image } from "astro:assets";
 import { CardGrid } from "@astrojs/starlight/components";
 import Card from "starlight-plugin-icons/components/Card.astro";
-import { HeroX } from "@six-tech/starlight-theme-six/components";
+import LandingHero from "../../components/LandingHero.astro";
 import background from "../../../public/hero-light.svg";
+import dashLight from "../../assets/dashboards/dash_light.webp";
+import dashDark from "../../assets/dashboards/dash_dark.webp";
 
-<HeroX
+<LandingHero
   title="LibreCoach"
   tagline={`Take Your RV Further`}
   titleColor="#0b85aaff"
@@ -30,7 +33,6 @@ import background from "../../../public/hero-light.svg";
     {
       text: "Learn How It Works",
       link: "/start-here/what-is-librecoach/",
-      icon: "right-arrow",
       variant: "primary",
     },
   ]}
@@ -58,8 +60,8 @@ import background from "../../../public/hero-light.svg";
   </Card>
 </CardGrid>
 
-![LibreCoach dashboard](../../assets/dashboards/dash_light.webp)
-![LibreCoach dashboard](../../assets/dashboards/dash_dark.webp)
+<Image src={dashLight} alt="LibreCoach Home Assistant dashboard in light mode" class="dash_light" loading="eager" fetchpriority="high" />
+<Image src={dashDark} alt="LibreCoach Home Assistant dashboard in dark mode" class="dash_dark" loading="eager" fetchpriority="high" />
 
 ## Choose Your Path
 

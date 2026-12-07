@@ -1,0 +1,284 @@
+---
+const PAGE_TITLE_ID = '_top';
+
+type ContentPosition =
+  | 'top-left'
+  | 'top-center'
+  | 'top-right'
+  | 'middle-left'
+  | 'middle-center'
+  | 'middle-right'
+  | 'bottom-left'
+  | 'bottom-center'
+  | 'bottom-right';
+
+interface BackgroundImageConfig {
+  background?: ImageMetadata;
+  backgroundLight?: ImageMetadata;
+  backgroundDark?: ImageMetadata;
+  alt?: string;
+  backgroundSize?: string;
+  backgroundPosition?: string;
+  backgroundRepeat?: string;
+  contentPosition?: ContentPosition;
+}
+
+interface ActionConfig {
+  text: string;
+  link: string;
+  variant?: 'primary' | 'secondary' | 'minimal';
+}
+
+interface Props {
+  title?: string;
+  tagline?: string;
+  titleColor?: string;
+  taglineColor?: string;
+  gap?: number | string;
+  height?: number | string;
+  px?: number | string;
+  py?: number | string;
+  mt?: string;
+  mb?: string;
+  radius?: string;
+  image?: BackgroundImageConfig;
+  actions?: ActionConfig[];
+}
+
+const {
+  image,
+  actions = [],
+  height,
+  px,
+  py,
+  gap,
+  mt,
+  mb,
+  radius,
+  title: customTitle,
+  tagline: customTagline,
+  titleColor,
+  taglineColor,
+} = Astro.props;
+
+const { data } = Astro.locals.starlightRoute.entry;
+const title = customTitle || data.title;
+const tagline = customTagline || data.description;
+
+let heroStyle = '';
+let contentPosition: ContentPosition = 'middle-center';
+let isBackgroundMode = false;
+
+if (image && (image.background || image.backgroundLight || image.backgroundDark)) {
+  isBackgroundMode = true;
+  contentPosition = image.contentPosition || 'middle-center';
+  const fallback = image.background?.src || image.backgroundLight?.src || image.backgroundDark?.src || '';
+  const bgSize = image.backgroundSize || 'cover';
+  const bgPosition = image.backgroundPosition || 'center';
+  const bgRepeat = image.backgroundRepeat || 'no-repeat';
+  const containerHeight = height ? (typeof height === 'string' ? height : `${height}px`) : '60vh';
+  heroStyle = `background-image: url(${fallback}); background-size: ${bgSize}; background-position: ${bgPosition}; background-repeat: ${bgRepeat}; height: ${containerHeight};`;
+}
+
+const getPaddingValue = (value: number | string | undefined, defaultValue: string) => {
+  if (value === undefined) return defaultValue;
+  if (typeof value === 'string') return value;
+  return `${value}px`;
+};
+
+const horizontalPadding = getPaddingValue(px, '2rem');
+const verticalPadding = getPaddingValue(py, '2rem');
+const gapValue = getPaddingValue(gap, '0.25rem');
+
+const [vertical, horizontal] = contentPosition.split('-');
+const justifyContent = { left: 'flex-start', center: 'center', right: 'flex-end' }[horizontal];
+const alignItems = { top: 'flex-start', middle: 'center', bottom: 'flex-end' }[vertical];
+const textAlign = horizontal as 'left' | 'center' | 'right';
+---
+
+<div class="container-section">
+  <div class="container-wrapper">
+    <div
+      class="container"
+      style={`padding-left: 1rem; padding-right: 1rem; padding-top: 1rem; padding-bottom: 1rem;${mt ? ` margin-top: ${mt};` : ''}${mb ? ` margin-bottom: ${mb};` : ''}`}
+    >
+      <div
+        class="six-hero"
+        class:list={{ 'six-hero-with-background': isBackgroundMode }}
+        style={`${isBackgroundMode ? heroStyle : ''}${radius ? ` border-radius: ${radius};` : ''}`}
+      >
+        <div
+          class={isBackgroundMode ? 'six-hero-content-overlay' : 'six-hero-content'}
+          style={isBackgroundMode
+            ? `justify-content: ${justifyContent}; align-items: ${alignItems}; text-align: ${textAlign}; padding: ${verticalPadding} ${horizontalPadding};`
+            : `gap: ${gapValue};${radius ? ` border-radius: ${radius};` : ''}`}
+        >
+          <div class="six-hero-content-wrapper" style={`gap: ${gapValue};`}>
+            <h1
+              class="six-hero-title"
+              id={PAGE_TITLE_ID}
+              data-page-title
+              set:html={title}
+              style={titleColor ? `color: ${titleColor};` : ''}
+            />
+            {tagline && (
+              <div class="six-hero-tagline" set:html={tagline} style={taglineColor ? `color: ${taglineColor};` : ''} />
+            )}
+            {actions.length > 0 && (
+              <div class="six-hero-actions">
+                {actions.map(({ link: href, text, variant = 'primary' }) => (
+                  <a href={href} class={`hero-cta ${variant}`}>
+                    {text}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .six-hero {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .six-hero-content {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .six-hero-with-background {
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+    display: flex;
+  }
+
+  .six-hero-content-overlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    box-sizing: border-box;
+    flex: 1;
+  }
+
+  .six-hero-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  @media (min-width: 1024px) {
+    .six-hero {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+    }
+
+    .six-hero-content-overlay {
+      padding: 3rem;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .six-hero {
+      padding-top: 2.5rem;
+      padding-bottom: 2.5rem;
+    }
+
+    .six-hero-content-overlay {
+      padding: 2.5rem;
+    }
+  }
+
+  .six-hero-title {
+    color: var(--foreground-light);
+    letter-spacing: -0.05em;
+    font-weight: 800;
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    margin: 0 !important;
+  }
+
+  @media (min-width: 1024px) {
+    .six-hero-title {
+      line-height: 1.1;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .six-hero-title {
+      font-size: 2.25rem;
+      line-height: 2.5rem;
+    }
+  }
+
+  .six-hero-tagline {
+    color: var(--muted-foreground);
+    font-weight: 300;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    max-width: 42rem;
+    margin: 0 !important;
+  }
+
+  .six-hero-actions {
+    width: 100%;
+    padding-top: 0.5rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .hero-cta {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.15s;
+    color: var(--primary-foreground);
+    font-weight: 500;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-radius: calc(var(--radius) - 2px);
+    white-space: nowrap;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    height: 2rem;
+    display: inline-flex;
+    text-decoration: inherit;
+  }
+
+  .hero-cta.primary {
+    background-color: var(--primary);
+  }
+
+  .hero-cta.primary:hover {
+    background-color: color-mix(in oklab, var(--primary) 90%, transparent);
+  }
+
+  .hero-cta.secondary {
+    background-color: var(--secondary);
+    color: var(--secondary-foreground);
+  }
+
+  .hero-cta.secondary:hover {
+    background-color: color-mix(in oklab, var(--secondary) 80%, transparent);
+  }
+
+  .hero-cta.minimal {
+    color: var(--accent-foreground);
+  }
+
+  .hero-cta.minimal:hover {
+    color: var(--accent-foreground);
+    background-color: var(--accent);
+  }
+</style>
