@@ -26,7 +26,7 @@
 	},
 	"devDependencies": {
 		"@iconify-json/mdi": "^1.2.3",
-		"@types/node": "^26.6.12",
+		"@types/node": "^24.19.5",
 		"@unocss/astro": "^66.14.0",
 		"@unocss/preset-icons": "^66.14.0",
 		"unocss": "^66.14.0",
