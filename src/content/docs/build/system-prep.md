@@ -27,6 +27,8 @@ draft: false
 You must edit the `config.txt` file **before** the first boot to enable the CAN HAT. This is done while the NVMe drive is still connected to your computer.
 After Step 1 completes, the disk will be automatically disconnected from the PC. You need to unplug the USB cable, then reconnect it again for this step.
 
+**Using a different CAN HAT?** The `dtoverlay` line in these steps is for the Waveshare Isolated RS485 CAN HAT (B). Other HATs need the lines from their maker's documentation instead. If the HAT has two channels, set **CAN Interface** in the [app configuration](/advanced-setup/config-settings/) to the channel that your coach is wired to.
+
 #### Windows Instructions
 
 1. Open **Command Prompt** as **Administrator** then type the following commands.
