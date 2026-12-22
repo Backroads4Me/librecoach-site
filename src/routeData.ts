@@ -113,12 +113,8 @@ export const onRequest = defineRouteMiddleware((context) => {
   }
 
   const ogTypeTag = head.find((item) => item.tag === 'meta' && item.attrs?.property === 'og:type');
-  if (ogTypeTag?.attrs) {
-    if (cleanId === '') {
-      ogTypeTag.attrs.content = 'website';
-    } else if (cleanId === 'kit') {
-      ogTypeTag.attrs.content = 'product';
-    }
+  if (ogTypeTag?.attrs && cleanId === '') {
+    ogTypeTag.attrs.content = 'website';
   }
 
   head.push({
@@ -183,44 +179,17 @@ export const onRequest = defineRouteMiddleware((context) => {
       itemListElement: buildBreadcrumbs(id, entry.data.title, canonicalUrl),
     });
 
-    if (cleanId === 'kit') {
-      graph.push({
-        '@type': 'Product',
-        name: 'Pre-Assembled LibreCoach Kit',
-        description: entry.data.description,
-        image: `${SITE_URL}/og-default.png`,
-        url: canonicalUrl,
-        brand: { '@id': ORG_ID },
-        offers: {
-          '@type': 'Offer',
-          price: '400.00',
-          priceCurrency: 'USD',
-          availability: 'https://schema.org/InStock',
-          url: canonicalUrl,
-          seller: { '@id': ORG_ID },
-          shippingDetails: {
-            '@type': 'OfferShippingDetails',
-            shippingRate: {
-              '@type': 'MonetaryAmount',
-              value: '0.00',
-              currency: 'USD',
-            },
-          },
-        },
-      });
-    } else {
-      graph.push({
-        '@type': 'TechArticle',
-        headline: entry.data.title,
-        description: entry.data.description,
-        url: canonicalUrl,
-        mainEntityOfPage: canonicalUrl,
-        author: { '@id': PERSON_ID },
-        publisher: { '@id': ORG_ID },
-        inLanguage: 'en',
-        ...(lastUpdated ? { dateModified: lastUpdated.toISOString() } : {}),
-      });
-    }
+    graph.push({
+      '@type': 'TechArticle',
+      headline: entry.data.title,
+      description: entry.data.description,
+      url: canonicalUrl,
+      mainEntityOfPage: canonicalUrl,
+      author: { '@id': PERSON_ID },
+      publisher: { '@id': ORG_ID },
+      inLanguage: 'en',
+      ...(lastUpdated ? { dateModified: lastUpdated.toISOString() } : {}),
+    });
   }
 
   head.push({
