@@ -58,3 +58,5 @@ Importing a configuration will overwrite your current LibreCoach entity names.
 5.  Select a previously exported `.json` file.
 6.  Click **Import**.
 7.  LibreCoach will apply the entity names and send a summary notification to Home Assistant when complete. No restart is needed.
+
+Lights, shades, locks, tanks, pumps, batteries, and thermostats show exactly the name in the file. On Home Assistant 2026.11 and newer, an entity that belongs to a piece of equipment shows the equipment's name first. For example, an input named `Step Light` on a TM102A module appears as `TM102A Step Light`. To show a shorter name on a dashboard, set the name on the card.
