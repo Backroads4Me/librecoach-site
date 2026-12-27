@@ -16,6 +16,7 @@ This guide uses a Raspberry Pi Compute Module 5 on a Waveshare base board. **It'
 
 - The CAN interface is built into the board, so there's no CAN HAT to stack.
 - The NVMe drive plugs straight into the board, with no adapter or ribbon cable.
+- The base board comes with a case.
 - The board accepts 7-36V, so it can run directly from your coach's 12V.
 
 :::note[Already have a Raspberry Pi, or want to use a different CAN HAT?]
@@ -26,7 +27,7 @@ The original build is still available. Follow the [Raspberry Pi + CAN HAT guide]
 
 A LibreCoach system has three main pieces:
 
-- **The hardware**: a Compute Module 5, base board, fan, and NVMe drive
+- **The hardware**: a Compute Module 5, base board with case, fan, and NVMe drive
 - **Home Assistant Operating System**
 - **The LibreCoach app**
 
