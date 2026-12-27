@@ -5,6 +5,9 @@ description: Guide to physically connecting LibreCoach hardware to your RV's CAN
 sidebar:
   order: 7
   label: Connection
+next:
+  link: /configuration/identify-devices/
+  label: Identify Devices
 draft: false
 ---
 
@@ -17,9 +20,9 @@ Working with your RV's electrical system carries risks. The RV-C network is low 
 Confirm these items before plugging LibreCoach into the RV-C network:
 
 - The LibreCoach app and supporting services have been installed and verified in Home Assistant.
-- The Pi has been shut down before connecting the CAN cable.
-- The CAN HAT termination jumpers are in the Off position unless you have a specific reason to add termination.
-- The CAN high, CAN low, positive, and ground wires match the connector and CAN HAT terminals.
+- The device has been shut down and the USB-C power supply is unplugged.
+- The CAN termination jumper is in the Off position unless you have a specific reason to add termination.
+- The CAN high, CAN low, positive, and ground wires match the connector and the terminals on your base board or CAN HAT.
 - The cable is routed and secured so it cannot pull loose or rub while driving.
 
 LibreCoach is intended for monitoring and convenience control. Keep the RV's original switches, panels, and manual procedures available for essential systems.
@@ -44,9 +47,15 @@ The first step is finding where to plug in the hardware. Your RV-C network runs 
 
 ## Connection
 
-Plug the 3M connector into the port and connect the screw terminals to the CAN HAT. Once connected, power on the Pi. It should boot into Home Assistant automatically.
+1. Check that the cable's screw terminal wires are connected to your base board, or plug the terminal connectors into your CAN HAT.
+2. Plug the 3M connector into the open RV-C port. The cable supplies power, so the device should start up and boot into Home Assistant automatically.
 
-_Once satisfied with the location, secure the Pi and wires for travel._
+![Image needed: device connected in the coach](../../../assets/placeholder.webp)
+_Photo: the recommended build connected to an RV-C port in a coach._
+
+If you built the [Raspberry Pi + CAN HAT version](/build-pi/overview/) and power it separately over USB-C, connect that power supply last.
+
+_Once satisfied with the location, secure the device and wires for travel._
 
 ## What Happens Next
 

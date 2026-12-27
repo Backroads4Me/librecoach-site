@@ -1,19 +1,21 @@
 ---
 filename: can-cable
 title: CAN Cable Assembly
-description: Instructions for assembling the custom CAN bus cable using NMEA 2000 components.
+description: Instructions for assembling the RV-C cable that carries data and 12V power to the LibreCoach base board.
 sidebar:
   order: 5
   label: CAN Cable
 draft: false
 ---
 
+This cable connects the base board to your RV's CAN bus. It carries both the RV-C data and the 12V that powers the board.
+
+_Building with a Raspberry Pi and CAN HAT? Use the [original cable guide](/build-pi/can-cable/)._
+
 ## Recommended CAN bus cable
 
 - NMEA 2000 Backbone/Drop Cable <a href="https://amzn.to/4tbb3YZ" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
 - _Specs_: 22AWG/2C and 24AWG/2C, shielded.
-
-These instructions will guide you in creating a high-quality, shielded twisted-pair cable to connect your LibreCoach device to the RV's CAN bus. While other cabling methods are possible, this approach is recommended for its reliability, proper wire gauge, and ease of assembly. The recommended cable uses 22AWG wires, which are suitable for carrying the 12V power supply to the Pi. If you intend to power the Pi using a separate USB-C power supply, wire size is less critical, and alternatives like ethernet cable will work perfectly. You could also run two separate, dedicated wires for power if preferred.
 
 ## Prepare the Cable
 
@@ -25,7 +27,6 @@ This end will connect to the RV using the 3M Mini-Clamp connector.
 
 2.  Strip back the black outer jacket about **1 inch**. **Do not** strip the insulation from the individual small wires on this end. The 3M connector is designed to cut through the insulation.
     ![Exposed wires](../../../assets/cable/cable_0.webp)
-
 3.  Insert the unstripped wires into the 3M Mini-Clamp connector exactly as shown. From the side with the retaining clip the color order is red, white, blue, black. Ensure they are fully seated.
     ![Inserting wires into 3M connector](../../../assets/cable/cable_1.webp)
 4.  There will be a raised side to the connector.
@@ -35,13 +36,39 @@ This end will connect to the RV using the 3M Mini-Clamp connector.
 
 ## Prepare End B
 
-This end will connect to the screw terminals on the Waveshare CAN HAT.
+This end connects to two separate screw terminals on the base board: one for power and one for CAN.
 
-6.  Strip back the black outer jacket about **2.5 inches**. Then strip approximately **1/4 inch** of insulation off the ends of the colored wires.
-    ![Exposed wires](../../../assets/cable/cable_4.webp)
-7.  Insert the stripped wires into the CAN HAT terminal connectors exactly as shown and tighten the screw.
-    ![Wires connected to terminal block](../../../assets/cable/cable_5.webp)
-8.  The terminal connectors will plug into the CAN HAT later when installed in the RV. (not necessary now)
-    ![Finished cable assembly connected to Pi](../../../assets/cable/cable_6.webp)
+| Wire color | Purpose | Base board terminal |
+| --- | --- | --- |
+| Red | 12V positive | 7-36V power input, positive (+) |
+| Black | Ground | 7-36V power input, negative (-) |
+| White | CAN High | CAN terminal, H |
+| Blue | CAN Low | CAN terminal, L |
+
+:::danger[Check the Labels Before Tightening]
+Match each wire to the labels printed on the board. Connecting 12V to the CAN or RS485 terminals, or reversing positive and negative, can damage the board.
+:::
+
+6.  Strip back the black outer jacket far enough for the wires to reach both terminals. Then strip approximately **1/4 inch** of insulation off the ends of the colored wires.
+
+    ![Image needed: End B stripped](../../../assets/placeholder.webp)
+    _Photo: the stripped cable end, showing how much jacket to remove._
+
+7.  Insert the red and black wires into the 7-36V power terminal and tighten the screws
+
+    ![Image needed: power wires connected](../../../assets/placeholder.webp)
+    _Photo: close-up of the red and black wires, with the + and - labels readable._
+
+8.  Insert the white and blue wires into the CAN terminal and tighten the screws
+
+    ![Image needed: CAN wires connected](../../../assets/placeholder.webp)
+    _Photo: close-up of the white and blue wires, with the H and L labels readable._
+
+9.  Tug each wire gently to check that it's held firmly and that no loose strands touch another terminal
+
+    ![Image needed: finished cable](../../../assets/placeholder.webp)
+    _Photo: the finished cable connected to the base board._
+
+Don't plug the cable into your RV yet. You'll install the software first, using USB-C power.
 
 ### Your CAN cable is now ready!

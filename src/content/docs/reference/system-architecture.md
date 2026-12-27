@@ -15,8 +15,8 @@ LibreCoach translates between your RV's systems and Home Assistant using two com
 
 LibreCoach runs on commodity hardware that's easy to source and replace.
 
-- **Raspberry Pi 5**: Host computer with NVMe storage support.
-- **CAN HAT**: Adds a CAN controller to the Pi so it can talk to the RV-C network.
+- **Raspberry Pi**: Host computer with NVMe storage support. The [recommended build](/build/overview/) uses a Compute Module 5, and the [original build](/build-pi/overview/) uses a Raspberry Pi 5.
+- **CAN interface**: Lets the Pi talk to the RV-C network. It is built into the recommended base board, or added to a Raspberry Pi with a CAN HAT.
 
 ## Software Stack
 
@@ -51,5 +51,5 @@ Maintains device state, records history, and serves the dashboard to your browse
 
 1. You tap "Bedroom Light" in Home Assistant.
 2. Node-RED encodes the RV-C command and publishes it to MQTT.
-3. The Vehicle Bridge relays it through the CAN HAT onto the RV-C bus.
+3. The Vehicle Bridge relays it through the CAN interface onto the RV-C bus.
 4. The lighting module executes the command and broadcasts a status update back through the same path.

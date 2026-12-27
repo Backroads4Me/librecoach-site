@@ -1,0 +1,56 @@
+---
+filename: hardware
+title: Raspberry Pi + CAN HAT Hardware
+description: Recommended Raspberry Pi 5, Waveshare CAN HAT, NVMe storage, and NMEA 2000 cabling bill of materials for building LibreCoach.
+sidebar:
+  order: 2
+  label: Hardware
+draft: false
+---
+
+:::tip[Starting From Scratch?]
+The [recommended build](/build/overview/) is easier, with CAN and NVMe support built into one board. This guide is for anyone who already has a Raspberry Pi or prefers a CAN HAT.
+:::
+
+The Raspberry Pi ecosystem is highly flexible, and LibreCoach hardware could be built in many different ways.
+
+You could reduce cost by using an older-generation Pi, a different CAN HAT, or an SD card instead of NVMe. It's even possible to run without a case or use basic, off-the-shelf cabling. On the other end of the spectrum, you could opt for more RAM and storage, alternate cases, or additional hardware for more complex builds.
+
+That said, the components recommended here were chosen deliberately: they're good quality, easy to assemble, and readily available, and I run this exact setup in my own coach.
+
+## Recommended Bill of Materials
+
+Amazon links are provided purely for convenience. Other vendor options are listed below to help shop around.
+
+_Disclosure: This site uses affiliate links. If you make a purchase through these links, I may earn a small commission at no additional cost to you. As an Amazon Associate, I earn from qualifying purchases._
+
+#### The build guide assumes the following components.
+
+1.  Raspberry Pi 5 (4GB): <a href="https://amzn.to/4ak7eZU" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/raspberry-pi-5.htm?sku=25837&aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
+2.  Waveshare Isolated RS485 CAN HAT (B): <a href="https://amzn.to/4r1H444" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/rs485-can-hat-b.htm?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
+3.  Waveshare PCIe to M.2 Adapter (E): <a href="https://amzn.to/3SOfWtc" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/pcie-to-m.2-board-e.htm?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
+4.  NVMe SSD: <a href="https://amzn.to/4xRRM0Y" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/sk-nvme-2242-128g-ssd-m.2.htm?sku=27379&aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a> (M key 2230 or 2242 format)
+5.  Case: <a href="https://amzn.to/3LVEvl5" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://amzn.to/4xMXEJ7" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
+6.  Power Supply: <a href="https://amzn.to/3LH7toM" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> <a href="https://www.waveshare.com/psu-27w-usb-c-c.htm?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a> (USB-C 27W+)
+7.  USB NVMe Enclosure: <a href="https://amzn.to/46lNDGo" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
+8.  CAN bus Cable: <a href="https://amzn.to/4tbb3YZ" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
+9.  3M connector: <a href="https://www.digikey.com/short/33rz8qwt" target="_blank" rel="noopener">DigiKey</a> or <a href="https://mou.sr/4tt7vAH" target="_blank" rel="noopener">Mouser</a>
+
+#### Additional items that are useful
+
+1. Thin Gauge Wire strippers: <a href="https://amzn.to/3LN2zXj" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a>
+2. Micro HDMI to HDMI cable: <a href="https://amzn.to/4rtNvNr" target="_blank" rel="noopener noreferrer nofollow sponsored">Amazon</a> (allows connecting Pi to regular PC monitor)
+
+_Prices change often, but this build currently costs around $350._
+
+### Recommended Vendors in No Particular Order
+
+- <a href="https://www.waveshare.com/?aff_id=LibreCoach" target="_blank" rel="noopener nofollow sponsored">Waveshare</a>
+- <a href="https://www.pishop.us" target="_blank" rel="noopener">PiShop</a>
+- <a href="https://thepihut.com/" target="_blank" rel="noopener">The Pi Hut</a>
+- <a href="https://www.canakit.com" target="_blank" rel="noopener">CanaKit</a>
+- <a href="https://www.digikey.com/en/products/detail/raspberry-pi/SC1431/21658261" target="_blank" rel="noopener">Digikey</a>
+- <a href="https://www.sparkfun.com/" target="_blank" rel="noopener">SparkFun</a>
+- <a href="https://www.microcenter.com/product/673712/raspberry-pi-5" target="_blank" rel="noopener">MicroCenter</a>
+- <a href="https://makerbright.com/" target="_blank" rel="noopener">MakerBright</a>
+- <a href="https://ameridroid.com" target="_blank" rel="noopener">ameriDroid</a>

@@ -72,6 +72,27 @@ content:
       - { name: body, label: Content, type: rich-text }
 
 
+  - name: build-pi
+    label: "🛠️ Build (Raspberry Pi + CAN HAT)"
+    type: collection
+    path: src/content/docs/build-pi
+    filename: "{filename}.md"
+    view:
+      primary: filename
+      fields: [filename, title, draft]
+    fields:
+      - { name: filename, label: Filename, type: string, required: true }
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: Description, type: string, required: true }
+      - name: sidebar
+        label: Sidebar Settings
+        type: object
+        fields:
+          - { name: order, label: Order, type: number }
+          - { name: label, label: Custom Label, type: string }
+      - { name: draft, label: Draft, type: boolean, default: false }
+      - { name: body, label: Content, type: rich-text }
+
   - name: advanced-setup
     label: "🔌 Advanced Setup"
     type: collection

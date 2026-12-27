@@ -14,16 +14,16 @@ draft: false
 The initial startup requires a **wired ethernet** connection for initial access to Home Assistant. You'll configure Wi-Fi through the Home Assistant interface, then you can disconnect ethernet. The hardware does not yet need to be connected to your RV.
 :::
 
-1. Connect the Pi to your router via ethernet cable
-2. Connect a USB-C power supply to the Pi
-3. The Pi will likely startup when plugged in, if not, power on the Raspberry Pi using the button on the case.
+1. Connect the device to your router via ethernet cable
+2. Connect a USB-C power supply to the device
+3. It should start up when plugged in. If it doesn't and your build has a power button, press it.
 4. Wait ~5 minutes for the initial boot and setup to complete
 
 ## Access Home Assistant
 
 5. Open a web browser on a device connected to the same network
 6. Navigate to: <a href="http://homeassistant.local" target="_blank" rel="noopener">http://homeassistant.local</a>
-   - If that doesn't work, find the Pi's IP address in your router's admin page and use `http://<IP_ADDRESS>`
+   - If that doesn't work, find the device's IP address in your router's admin page and use `http://<IP_ADDRESS>`
    - If Home Assistant is configured to use a custom web server port, append it to the address, for example `http://<IP_ADDRESS>:8123`
 7. Follow the Home Assistant onboarding wizard
 
@@ -86,7 +86,8 @@ Or manually:
 
 ### LibreCoach is now installed!
 
-### Shut down the Pi and connect to the RV
+### Shut down and connect to the RV
 
 20. **Settings** → **System**, **Power Button** (top right), **Advanced options**, **Shutdown system**
     ![System shutdown options](../../../assets/software/software_6.webp)
+21. Wait a minute, then unplug the USB-C power supply before moving on to the [RV Connection](/build/connection/)

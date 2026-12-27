@@ -19,7 +19,7 @@ The LibreCoach community hangs out in three places:
 Search first. Many problems have already been solved. When posting a question, include:
 
 1. **RV**: Year, make, model (e.g., _2022 Tiffin Allegro Bus 45OPP_)
-2. **Hardware**: Pi model, CAN HAT type (e.g., _Pi 4, Waveshare RS485/CAN HAT_)
+2. **Hardware**: Recommended build, or your Pi model and CAN HAT type (e.g., _Pi 4, Waveshare RS485/CAN HAT_)
 3. **Software**: Home Assistant and LibreCoach versions
 4. **The problem**: What you expected vs. what happened
 5. **Logs**: Relevant app logs

@@ -41,7 +41,7 @@ LibreCoach is built on **Home Assistant**, a widely used open-source home automa
 
 ![LibreCoach System Architecture](../../../assets/architecture-diagram.webp)
 
-1. A Raspberry Pi with a CAN HAT connects to your RV's CAN bus wiring.
+1. A Raspberry Pi with a CAN interface connects to your RV's CAN bus wiring.
 2. The raw RV-C messages are passed along as MQTT messages.
 3. Node-RED flows decode those messages and create entities in Home Assistant automatically.
 

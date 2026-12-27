@@ -181,7 +181,13 @@ export default defineConfig({
           },
           {
             label: "Build",
-            items: [{ autogenerate: { directory: "build" } }],
+            items: [
+              { autogenerate: { directory: "build" } },
+              {
+                label: "Raspberry Pi + CAN HAT",
+                items: [{ autogenerate: { directory: "build-pi" } }],
+              },
+            ],
           },
           {
             label: "Configuration",

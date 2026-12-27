@@ -31,7 +31,7 @@ Then LibreCoach won't work for your rig. It depends on the RV-C network to disco
 
 ### Can I use LibreCoach with my existing Home Assistant setup?
 
-Yes! If you already run Home Assistant, you can add a CAN HAT and install LibreCoach, including its Node-RED and Mosquitto supporting services. See the [Installation Guide](/build/software/).
+Yes! If you already run Home Assistant, you can add a CAN HAT and install LibreCoach, including its Node-RED and Mosquitto supporting services. See the [CAN HAT setup](/build-pi/system-prep/#manual-setup) and [Installation Guide](/build/software/).
 
 ### Is it safe to use?
 
