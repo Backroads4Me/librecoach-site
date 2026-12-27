@@ -40,26 +40,28 @@ This end connects to two separate screw terminals on the base board: one for pow
 
 | Wire color | Purpose | Base board terminal |
 | --- | --- | --- |
-| Red | 12V positive | 7-36V power input, positive (+) |
-| Black | Ground | 7-36V power input, negative (-) |
-| White | CAN High | CAN terminal, H |
-| Blue | CAN Low | CAN terminal, L |
+| Red | 12V positive | **DC 7~36V**, positive (**VIN** on the case, **+** on the board) |
+| Black | Ground | **DC 7~36V**, ground (ground symbol on the case, **-** on the board) |
+| White | CAN High | **CAN**, **H** |
+| Blue | CAN Low | **CAN**, **L** |
+
+The two terminals are at opposite ends of the green connectors. The ones in between are for GPIO and RS485 (CH1 and CH2), and stay empty.
 
 :::danger[Check the Labels Before Tightening]
-Match each wire to the labels printed on the board. Connecting 12V to the CAN or RS485 terminals, or reversing positive and negative, can damage the board.
+Match each wire to the labels on the case. Connecting 12V to any other terminal, or reversing power and ground, can damage the board. Never connect a power supply to the round DC jack while the cable is wired to the DC 7~36V terminal.
 :::
 
-6.  Strip back the black outer jacket far enough for the wires to reach both terminals. Then strip approximately **1/4 inch** of insulation off the ends of the colored wires.
+6.  Strip back the black outer jacket far enough for the wires to reach both ends of the green connectors. Then strip approximately **1/4 inch** of insulation off the ends of the colored wires.
 
     ![Image needed: End B stripped](../../../assets/placeholder.webp)
     _Photo: the stripped cable end, showing how much jacket to remove._
 
-7.  Insert the red and black wires into the 7-36V power terminal and tighten the screws
+7.  Insert the red and black wires into the **DC 7~36V** terminal and tighten the screws
 
     ![Image needed: power wires connected](../../../assets/placeholder.webp)
-    _Photo: close-up of the red and black wires, with the + and - labels readable._
+    _Photo: close-up of the red and black wires, with the VIN and ground labels on the case readable._
 
-8.  Insert the white and blue wires into the CAN terminal and tighten the screws
+8.  Insert the white and blue wires into the **CAN** terminal and tighten the screws
 
     ![Image needed: CAN wires connected](../../../assets/placeholder.webp)
     _Photo: close-up of the white and blue wires, with the H and L labels readable._

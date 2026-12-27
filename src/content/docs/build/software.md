@@ -15,8 +15,8 @@ The initial startup requires a **wired ethernet** connection for initial access 
 :::
 
 1. Connect the device to your router via ethernet cable
-2. Connect a USB-C power supply to the device
-3. It should start up when plugged in. If it doesn't and your build has a power button, press it.
+2. Connect a USB-C power supply to the device. On the recommended base board, use the port labeled **TYPE-C**.
+3. It should start up when plugged in. If it doesn't, press the power button (labeled **PSW** on the recommended base board).
 4. Wait ~5 minutes for the initial boot and setup to complete
 
 ## Access Home Assistant
