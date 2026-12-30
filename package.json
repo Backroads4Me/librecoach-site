@@ -27,9 +27,9 @@
 	"devDependencies": {
 		"@iconify-json/mdi": "^1.2.3",
 		"@types/node": "^24.19.5",
-		"@unocss/astro": "^66.14.0",
-		"@unocss/preset-icons": "^66.14.0",
-		"unocss": "^66.14.0",
+		"@unocss/astro": "^66.15.0",
+		"@unocss/preset-icons": "^66.15.0",
+		"unocss": "^66.15.0",
 		"wrangler": "^4.177.0"
 	},
 	"overrides": {
